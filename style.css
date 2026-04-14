@@ -702,14 +702,19 @@ h1 {
   }
 
   .hero-text p {
-    font-size: 15px;
+    /* font-size: 15px;
     line-height: 20px;
-     max-width: 550px;
+     max-width: 550px; */
+      font-family: "Barlow", sans-serif;
+    font-size: 15px;
+    line-height: 25px;
+    color: #d0d6f9;
+    max-width: 357px;
   }
 
   .btn button {
-    width: 350px;
-    height: 350px;
+    width: 260px;
+    height: 260px;
     padding: 20px;
   }
 
@@ -915,10 +920,10 @@ h1 {
   }
 
   .description {
-    font-size: 12px;
+    font-family: "Barlow", sans-serif;
+    font-size: 15px;
     line-height: 25px;
+    color: #d0d6f9;
     max-width: 327px;
-    margin: 0 auto;
-    padding-bottom: 40px;
   }
 }
