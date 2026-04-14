@@ -1,0 +1,475 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./assets/favicon-32x32.png"
+    />
+    <title>Frontend Mentor | Space tourism website</title>
+  </head>
+  
+  <body> 
+    <nav class="navbar">
+      <div class="logo">
+        <img src="./assets/shared/logo.svg" alt="" />
+      </div>
+
+      <div class="divider"></div>
+
+      <div class="menu-toggle" id="mobile-menu">
+        <img
+          src="./assets/shared/icon-hamburger.svg"
+          alt="menu"
+          id="menu-icon"
+        />
+      </div>
+
+      <ul class="nav-links">
+        <li>
+          <a href="#home" class="active"><span>00</span> Home</a>
+        </li>
+        <li>
+          <a href="#destination"><span>01</span> Destination</a>
+        </li>
+        <li>
+          <a href="#crew"><span>02</span> Crew</a>
+        </li>
+        <li>
+          <a href="#technology"><span>03</span> Technology</a>
+        </li>
+      </ul>
+    </nav>
+
+    <div class="home-section" id="home">
+      <div class="hero-text">
+        <h5>SO, YOU WANT TO TRAVEL TO</h5>
+        <h1>SPACE</h1>
+        <p>
+          Let’s face it; if you want to go to space, you might as well genuinely
+          go to outer space and not hover kind of on the edge of it. Well sit
+          back, and relax because we’ll give you a truly out of this world
+          experience!
+        </p>
+      </div>
+      <div class="btn">
+        <button>EXPLORE</button>
+      </div>
+    </div>
+
+    <div class="tabs" id="destination">
+      <section class="destination-section" id="moon" style="display: block">
+        <h2 class="section-title"><span>01</span> PICK YOUR DESTINATION</h2>
+
+        <div class="destination-container">
+          <div class="dis-image">
+            <img src="./assets/destination/image-moon.png" alt="Moon" />
+          </div>
+
+          <div class="hero-2-text">
+            <nav class="destination-nav">
+              <a
+                href="javascript:void(0)"
+                class="active"
+                onclick="showTab('moon')"
+                >MOON</a
+              >
+              <a href="javascript:void(0)" onclick="showTab('mars')">MARS</a>
+              <a href="javascript:void(0)" onclick="showTab('europa')"
+                >EUROPA</a
+              >
+              <a href="javascript:void(0)" onclick="showTab('titan')">TITAN</a>
+            </nav>
+
+            <h1 class="destination-name">MOON</h1>
+
+            <p class="description">
+              See our planet as you’ve never seen it before. A perfect relaxing
+              trip away to help regain perspective and come back refreshed.
+              While you’re there, take in some history by visiting the Luna 2
+              and Apollo 11 landing sites.
+            </p>
+
+            <div class="divider"></div>
+
+            <div class="stats-container">
+              <div class="stat-box">
+                <span class="stat-label">AVG. DISTANCE</span>
+                <span class="stat-value">384,400 km</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">EST. TRAVEL TIME</span>
+                <span class="stat-value">3 days</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="destination-section" id="mars" style="display: none">
+        <h2 class="section-title"><span>01</span> PICK YOUR DESTINATION</h2>
+
+        <div class="destination-container">
+          <div class="">
+            <img
+              class="dis-image"
+              src="./assets/destination/image-mars.png"
+              alt="Mars"
+            />
+          </div>
+
+          <div class="hero-2-text">
+            <nav class="destination-nav">
+              <a href="javascript:void(0)" onclick="showTab('moon')">MOON</a>
+              <a
+                href="javascript:void(0)"
+                class="active"
+                onclick="showTab('mars')"
+                >MARS</a
+              >
+              <a href="javascript:void(0)" onclick="showTab('europa')"
+                >EUROPA</a
+              >
+              <a href="javascript:void(0)" onclick="showTab('titan')">TITAN</a>
+            </nav>
+
+            <h1 class="destination-name">MARS</h1>
+
+            <p class="description">
+              Don’t forget to pack your hiking boots. You’ll need them to tackle
+              Olympus Mons, the tallest planetary mountain in our solar system.
+              It’s two and a half times the size of Everest!
+            </p>
+
+            <div class="divider"></div>
+
+            <div class="stats-container">
+              <div class="stat-box">
+                <span class="stat-label">AVG. DISTANCE</span>
+                <span class="stat-value">225 mil. km</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">EST. TRAVEL TIME</span>
+                <span class="stat-value"> 9 months</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="destination-section" id="europa" style="display: none">
+        <h2 class="section-title"><span>01</span> PICK YOUR DESTINATION</h2>
+
+        <div class="destination-container">
+          <div class="dis-image">
+            <img src="./assets/destination/image-europa.webp" alt="Europa" />
+          </div>
+
+          <div class="hero-2-text">
+            <nav class="destination-nav">
+              <a href="javascript:void(0)" onclick="showTab('moon')">MOON</a>
+              <a href="javascript:void(0)" onclick="showTab('mars')">MARS</a>
+              <a
+                href="javascript:void(0)"
+                class="active"
+                onclick="showTab('europa')"
+                >EUROPA</a
+              >
+              <a href="javascript:void(0)" onclick="showTab('titan')">TITAN</a>
+            </nav>
+
+            <h1 class="destination-name">EUROPA</h1>
+
+            <p class="description">
+              The smallest of the four Galilean moons orbiting Jupiter, Europa
+              is a winter lover’s dream. With an icy surface, it’s perfect for a
+              bit of ice skating, curling, hockey, or simple relaxation in your
+              snug wintery cabin.
+            </p>
+
+            <div class="divider"></div>
+
+            <div class="stats-container">
+              <div class="stat-box">
+                <span class="stat-label">AVG. DISTANCE</span>
+                <span class="stat-value">628 MIL. KM</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">EST. TRAVEL TIME</span>
+                <span class="stat-value">3 YEARS</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="destination-section" id="titan" style="display: none">
+        <h2 class="section-title"><span>01</span> PICK YOUR DESTINATION</h2>
+
+        <div class="destination-container" id="titan">
+          <div class="dis-image">
+            <img src="./assets/destination/image-titan.png" alt="Titan" />
+          </div>
+
+          <div class="hero-2-text">
+            <nav class="destination-nav">
+              <a href="javascript:void(0)" onclick="showTab('moon')">MOON</a>
+              <a href="javascript:void(0)" onclick="showTab('mars')">MARS</a>
+              <a href="javascript:void(0)" onclick="showTab('europa')"
+                >EUROPA</a
+              >
+              <a
+                href="javascript:void(0)"
+                class="active"
+                onclick="showTab('titan')"
+                >TITAN</a
+              >
+            </nav>
+
+            <h1 class="destination-name">Titan</h1>
+
+            <p class="description">
+              The only moon known to have a dense atmosphere other than Earth,
+              Titan is a home away from home (just a few hundred degrees
+              colder!). As a bonus, you get striking views of the Rings of
+              Saturn.
+            </p>
+
+            <div class="divider"></div>
+
+            <div class="stats-container">
+              <div class="stat-box">
+                <span class="stat-label">AVG. DISTANCE</span>
+                <span class="stat-value">1.6 bil. km</span>
+              </div>
+              <div class="stat-box">
+                <span class="stat-label">EST. TRAVEL TIME</span>
+                <span class="stat-value">7 years</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- crew-section -->
+    <div class="tabs">
+      <section class="crew-section" id="commander" style="display: block">
+        <div class="crew-text-1">
+          <h4><span>02</span> Meet your crew</h4>
+          <div class="crew-text">
+            <div class="crew-text-2">
+              <h3>Douglas Hurley</h3>
+              <h2>Anousheh Ansari</h2>
+              <p>
+                Douglas Gerald Hurley is an American engineer, former Marine
+                Corps pilot and former NASA astronaut. He launched into space
+                for the third time as commander of Crew Dragon Demo-2.
+              </p>
+              <div class="dot-nav">
+                <div onclick="showTab('commander')" class="dot active"></div>
+                <div onclick="showTab('engineer')" class="dot"></div>
+                <div onclick="showTab('pilot')" class="dot"></div>
+                <div onclick="showTab('specialist')" class="dot"></div>
+              </div>
+            </div>
+            <div class="crew-image">
+              <img src="./assets/crew/image-douglas-hurley.webp" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="crew-section" id="engineer" style="display: none">
+        <div class="crew-text-1">
+          <h4><span>02</span> Meet your crew</h4>
+          <div class="crew-text">
+            <div class="crew-text-2">
+              <h3>Flight Engineer</h3>
+              <h2>Anousheh Ansari</h2>
+              <p>
+                Anousheh Ansari is an Iranian American engineer and co-founder
+                of Prodea Systems. Ansari was the fourth self-funded space
+                tourist, the first self-funded woman to fly to the ISS, and the
+                first Iranian in space.
+              </p>
+              <div class="dot-nav">
+                <div onclick="showTab('commander')" class="dot"></div>
+                <div onclick="showTab('engineer')" class="dot active"></div>
+                <div onclick="showTab('pilot')" class="dot"></div>
+                <div onclick="showTab('specialist')" class="dot"></div>
+              </div>
+            </div>
+            <div class="crew-image">
+              <img src="./assets/crew/image-anousheh-ansari.png" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="crew-section" id="pilot" style="display: none">
+        <div class="crew-text-1">
+          <h4><span>02</span> Meet your crew</h4>
+          <div class="crew-text">
+            <div class="crew-text-2">
+              <h3>Pilot</h3>
+              <h2>Victor Glover</h2>
+              <p>
+                Pilot on the first operational flight of the SpaceX Crew Dragon
+                to the International Space Station. Glover is a commander in the
+                U.S. Navy where he pilots an F/A-18.He was a crew member of
+                Expedition 64, and served as a station systems flight engineer.
+              </p>
+              <div class="dot-nav">
+                <div onclick="showTab('commander')" class="dot"></div>
+                <div onclick="showTab('engineer')" class="dot"></div>
+                <div onclick="showTab('pilot')" class="dot active"></div>
+                <div onclick="showTab('specialist')" class="dot"></div>
+              </div>
+            </div>
+            <div class="crew-image">
+              <img src="./assets/crew/image-victor-glover.webp" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="crew-section" id="specialist" style="display: none">
+        <div class="crew-text-1">
+          <h4><span>02</span> Meet your crew</h4>
+          <div class="crew-text">
+            <div class="crew-text-2">
+              <h3>Mission Specialist</h3>
+              <h2>Mark Shuttleworth</h2>
+              <p>
+                Mark Richard Shuttleworth is the founder and CEO of Canonical,
+                the company behind the Linux-based Ubuntu operating system.
+                Shuttleworth became the first South African to travel to space
+                as a space tourist.
+              </p>
+              <div class="dot-nav">
+                <div onclick="showTab('commander')" class="dot"></div>
+                <div onclick="showTab('engineer')" class="dot"></div>
+                <div onclick="showTab('pilot')" class="dot"></div>
+                <div onclick="showTab('specialist')" class="dot active"></div>
+              </div>
+            </div>
+            <div class="crew-image">
+              <img src="./assets/crew/image-mark-shuttleworth.webp" alt="" />
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- technology-section -->
+
+    <div class="tabs" id="technology">
+      <section class="technology" id="capsule" style="display: block">
+        <div class="space-tech">
+          <div class="tech-left">
+            <div class="tech-2">
+              <div class="circle-nav">
+                <div onclick="showTab('capsule')" class="circle active">1</div>
+                <div onclick="showTab('spaceport')" class="circle">2</div>
+                <div onclick="showTab('vehicle')" class="circle">3</div>
+              </div>
+              <div class="tech-3">
+                <p class="sub-title">03 Space launch 101</p>
+                <h4 class="small-heading">The terminology...</h4>
+                <h1>Space capsule</h1>
+                <p class="description">
+                  A space capsule is an often-crewed spacecraft that uses a
+                  blunt-body reentry capsule to reenter the Earth's atmosphere
+                  without wings. Our capsule is where you'll spend your time
+                  during the flight. It includes a space gym, cinema, and plenty
+                  of other activities to keep you entertained.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-right">
+            <img class="capsule-image"
+              src="./assets/technology/image-space-capsule-portrait.jpg"
+              alt=""
+            />
+          </div>
+        </div>
+      </section>
+      <section class="technology" id="spaceport" style="display: none">
+        <div class="space-tech">
+          <div class="tech-left">
+            <div class="tech-2">
+              <div class="circle-nav">
+                <div onclick="showTab('capsule')" class="circle">1</div>
+                <div onclick="showTab('spaceport')" class="circle active">
+                  2
+                </div>
+                <div onclick="showTab('vehicle')" class="circle">3</div>
+              </div>
+              <div class="tech-3">
+                <p class="sub-title">03 Space launch 101</p>
+                <h4 class="small-heading">The terminology...</h4>
+                <h1>Spaceport</h1>
+                <p class="description">
+                  A spaceport or cosmodrome is a site for launching (or
+                  receiving) spacecraft, by analogy to the seaport for ships or
+                  airport for aircraft. Based in the famous Cape Canaveral, our
+                  spaceport is ideally situated to take advantage of the Earth’s
+                  rotation for launch.
+                </p>
+              </div>
+            </div>
+          </div>
+
+           <div class="tech-right">
+            <img class="port-image"
+              src="./assets/technology/image-spaceport-portrait.jpg"
+              alt=""
+            />
+          </div>
+       
+        </div>
+      </section>
+      <section class="technology" id="vehicle" style="display: none">
+        <div class="space-tech">
+          <div class="tech-left">
+            <div class="tech-2">
+              <div class="circle-nav">
+                <div onclick="showTab('capsule')" class="circle">1</div>
+                <div onclick="showTab('spaceport')" class="circle">2</div>
+                <div onclick="showTab('vehicle')" class="circle active">3</div>
+              </div>
+              <div class="tech-3">
+                <p class="sub-title">03 Space launch 101</p>
+                <h4 class="small-heading">The terminology...</h4>
+                <h1>Launch vehicle</h1>
+                <p class="description">
+                  A launch vehicle or carrier rocket is a rocket-propelled
+                  vehicle used to carry a payload from Earth's surface to space,
+                  usually to Earth orbit or beyond. Our WEB-X carrier rocket is
+                  the most powerful in operation. Standing 150 metres tall, it's
+                  quite an awe-inspiring sight on the launch pad!
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="tech-right">
+            <img class="vehicle-image"
+              src="./assets/technology/image-launch-vehicle-portrait.jpg"
+              alt="Launch Vehile"
+            />
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
